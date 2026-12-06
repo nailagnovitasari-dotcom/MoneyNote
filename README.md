@@ -1,17 +1,34 @@
-# moneynote
+# MoneyNote
 
-A new Flutter project.
+A personal finance tracking application developed using Flutter and SQLite as an academic project.
 
-## Getting Started
+## Overview
 
-This project is a starting point for a Flutter application.
+MoneyNote is a mobile application designed to help users record and monitor their daily income and expenses through a simple interface.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- User login
+- Financial dashboard
+- Income and expense recording
+- Transaction categories
+- Transaction details
+- Financial statistics and charts
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technology Stack
+
+- Flutter
+- Dart
+- SQLite
+- sqflite
+- intl
+- fl_chart
+
+## Application Screenshots
+
+Screenshots of the application are provided in the `screenshots` folder.
+
+## Project Information
+
+MoneyNote was developed as an academic project for learning mobile application development.
+
