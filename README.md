@@ -32,3 +32,17 @@ Screenshots of the application are provided in the `screenshots` folder.
 
 MoneyNote was developed as an academic project for learning mobile application development.
 
+### Login
+![Login](screenshots/login.jpeg)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.jpeg)
+
+### Statistics
+![Statistics](screenshots/statistics.jpeg)
+
+### Add Transaction
+![Add Transaction](screenshots/add-transaction.jpeg)
+
+### Transaction Detail
+![Transaction Detail](screenshots/transaction-detail.jpeg)
